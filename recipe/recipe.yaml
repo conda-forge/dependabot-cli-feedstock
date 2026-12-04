@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.95.0"
+  version: "1.98.0"
 
 package:
   name: dependabot-cli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/dependabot/cli/archive/v${{ version }}.tar.gz
-  sha256: cd387c2d4dbf7810fbef4838ec6645eada9a86ef5725215ba9e657c7d0fa685c
+  sha256: ba9835fefc45fff9f43a569af2cffc195255b7e9037039d093606ac3c30531f2
 
 build:
   number: 0
